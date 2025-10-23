@@ -165,9 +165,9 @@ export default function Home() {
           </div>
         </div>
         <div className="relative">
-          <div className="absolute -inset-6 bg-gradient-to-tr from-teal-500/20 to-cyan-500/10 blur-2xl rounded-3xl" />
-          <div className="relative bg-slate-900/60 border border-slate-800 rounded-2xl p-6 codecard">
-            <pre className="whitespace-pre-wrap">
+          <div className="absolute inset-0 md:-inset-6 bg-gradient-to-tr from-teal-500/20 to-cyan-500/10 blur-2xl rounded-3xl" />
+          <div className="relative bg-slate-900/60 border border-slate-800 rounded-2xl p-6 codecard overflow-hidden">
+            <pre className="whitespace-pre-wrap overflow-x-auto max-w-full">
               <code>
                 {/* <div class="profile-card"> */}
                 <span className="tok-bracket">&lt;</span>
@@ -227,12 +227,19 @@ export default function Home() {
             </pre>
           </div>
         </div>
-        <div id="icons" className="col-span-2 ispinY ">
-          <SiReact size={100} color="#61DBFB" className="iFace iFront" />
-          <SiSpringboot size={100} className="text-green-500 iFace iRight" />
-          <SiNextdotjs size={100} className="text-gray-200 iFace iBack" />
-          <SiPostgresql size={100} className="text-sky-500 iFace iLeft" />
-        </div>
+        <div className="col-span-2 w-full flex justify-center mt-10">
+  {/* 3D scene */}
+  <div className="relative w-56 h-56 sm:w-64 sm:h-64 [perspective:700px] overflow-hidden">
+    {/* cube */}
+    <div className="absolute inset-0 [transform-style:preserve-3d] ispinY">
+      <SiReact size={100} color="#61DBFB" className="iFace iFront left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2" />
+      <SiSpringboot size={100} className="text-green-500  iFace iRight left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2" />
+      <SiNextdotjs size={100} className="text-gray-200  iFace iBack  left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2" />
+      <SiPostgresql size={100} className="text-sky-500   iFace iLeft  left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2" />
+    </div>
+  </div>
+</div>
+
       </section>
 
       {/* PROJECTS */}

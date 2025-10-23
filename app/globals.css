@@ -96,7 +96,7 @@ animation: photo 1s ease-in-out 1 ;
 }
 @keyframes spinY {
   0% {
-    transform: translateX(0px) rotateY(0deg);
+    transform:  rotateY(0deg);
   }
   25%{
     transform: rotateY(90deg);
